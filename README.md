@@ -49,7 +49,7 @@
 
 <!-- 5. Cloud Providers -->
 <p align="center">
-  <img src="https://www.vectorlogo.zone/logos/amazon_awslambda/amazon_awslambda-icon.svg" width="40"/>
+  <img src="https://upload.vectorlogo.zone/logos/amazon_aws/images/dac99a41-2fb1-4a37-ba34-7284cf2d303c.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
