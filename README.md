@@ -41,9 +41,9 @@
   <img src="https://www.vectorlogo.zone/logos/databricks/databricks-icon.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/dbt.svg" width="40"/>
   <img src="https://www.vectorlogo.zone/logos/snowflake/snowflake-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/apache_pig/apache_pig-icon.svg" width="40"/>
     <img src="https://www.vectorlogo.zone/logos/apache_flink/apache_flink-icon.svg" width="40"/>
-    <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40"/>
+    <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-ar21~bgwhite.svg" width="40"/>
  
 </p>
 
@@ -66,8 +66,8 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/redhat/redhat-ar21.svg" width="40"/>
    <img src="https://www.vectorlogo.zone/logos/ciliumio/ciliumio-icon.svg" width="40"/>
    <img src="https://www.vectorlogo.zone/logos/istioio/istioio-icon.svg" width="40"/>
  
